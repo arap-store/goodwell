@@ -1,0 +1,152 @@
+/* General Styles */
+body {
+    margin: 0;
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: #ffffff;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* Ensures vertical alignment */
+    padding: 20px 50px;
+    background-color: #0a0a0a;
+}
+
+/* New Container for Logo and Text */
+.brand-container {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* Space between logo and text */
+}
+
+/* Logo Styling */
+.brand-logo {
+    height: 30px; /* Adjust size to match text height */
+    width: auto;
+    display: block;
+}
+
+/* Brand Name Text */
+.brand-text {
+    font-weight: bold;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+/* Hero Section */
+.hero {
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #0a0a0a;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #cccccc;
+    margin-bottom: 25px;
+}
+
+.cta-button {
+    padding: 15px 30px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+/* Product Grid */
+.product-section {
+    padding: 50px;
+    background-color: #121212; /* Slightly lighter background for contrast */
+}
+
+.product-section h2 {
+    font-size: 24px;
+    margin-bottom: 30px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 40px;
+}
+
+.product-card {
+    background: #0a0a0a;
+    padding: 20px;
+    text-align: center;
+}
+
+.product-image {
+    height: 350px;
+    background-color: #333; /* Placeholder for actual product photo */
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    margin: 0 0 5px 0;
+    font-weight: normal;
+}
+
+.product-card p {
+    font-size: 14px;
+    color: #888;
+    margin: 0;
+}
+.brand-info {
+    display: flex;
+    justify-content: space-around;
+    padding: 60px 50px;
+    background-color: #0a0a0a;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+    gap: 40px;
+}
+
+.info-card {
+    max-width: 400px;
+    text-align: left;
+}
+
+.info-card h3 {
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.info-card p {
+    color: #888;
+    line-height: 1.6;
+}
